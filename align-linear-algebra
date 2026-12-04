@@ -1,0 +1,74 @@
+Cria uma nova change no OpenSpec chamada "align-linear-algebra-simulator".
+
+### 1. Fluxo de Cadastro e Gestão de Usuários
+1. **Vínculo com Turma (`class_id`):** Adicionar o campo de turma no formulário de cadastro e na listagem, conectando com a estrutura de relatórios (`/report/{class_id}`) e base de dados.
+2. **Captura Facial via Webcam + Upload:** Permitir que o usuário escolha entre fazer upload de uma imagem ou capturar a foto diretamente pela webcam no momento do cadastro, com pré-visualização antes de enviar.
+3. **Biometria Obrigatória ou Fluxo em Duas Etapas:** Garantir que o cadastro do aluno envie imediatamente a imagem para `/students/{code}/face` e exiba feedback claro se o rosto foi detectado e o embedding gerado com sucesso (rejeitando ou alertando caso não haja rosto válido na imagem).
+4. **Status Biométrico na Lista de Alunos:** Exibir na tabela/lista de alunos um indicador visual se o aluno já possui biometria registrada ou se está pendente, com um botão de ação rápida para cadastrar/atualizar o rosto de alunos existentes.
+
+### 2. Telas e Controle de Acesso
+Organizar a navegação do frontend para contemplar claramente todas as telas exigidas:
+- **Painel Administrativo (Dashboard):** Resumo de total de utilizadores cadastrados, acessos autorizados vs. bloqueados hoje, e taxa média de similaridade.
+- **Captura Facial (Tempo Real ou Fotografia):** Permitir reconhecimento ao vivo pela webcam E também via upload de fotografia estática, exibindo claramente o resultado: **ACESSO AUTORIZADO** ou **ACESSO BLOQUEADO** (com motivo: rosto não cadastrado, similaridade abaixo do limiar, ou falha na vivacidade EAR/MAR).
+- **Histórico de Acessos:** Registar tanto os acessos autorizados quanto as **tentativas bloqueadas** (guardando data/hora, utilizador identificado ou "Desconhecido", status `authorized`/`blocked`, motivo e score de similaridade).
+- **Configurações:** Permitir ajustar dinamicamente o limiar de decisão (threshold de similaridade) e alternar a exibição dos detalhes matemáticos.
+- **Login (Opcional):** Tela simples de acesso administrativo antes de liberar alterações de cadastro/configurações.
+
+### 3. Integração com Álgebra Linear
+Integrar no sistema os conceitos matemáticos correspondentes:
+Transformações Lineares
+
+Conteúdos:
+
+    Matrizes e Transformações;
+    Transformações Lineares;
+    Núcleo e Imagem;
+    Mudança de Base.
+
+Aplicações no sistema
+
+    captura da imagem;
+    alinhamento da face;
+    redimensionamento;
+    normalização;
+    processamento da imagem.
+
+
+Autovalores, Autovetores e Diagonalização
+
+Conteúdos:
+
+    Polinômio Característico;
+    Autovalores;
+    Autovetores;
+    Diagonalização.
+
+Aplicações
+
+    reconhecimento facial;
+    extração de características;
+    redução da dimensionalidade;
+    algoritmo Eigenfaces;
+    classificação de rostos.
+
+
+Espaços com Produto Interno
+
+Conteúdos:
+
+    Produto Interno;
+    Ortogonalidade;
+    Processo de Gram-Schmidt;
+    Projeção Ortogonal.
+
+Aplicações
+
+    comparação entre rostos;
+    cálculo de similaridade;
+    classificação das imagens;
+    decisão de reconhecimento;
+    redução de ruídos.
+
+Gera os artefatos de planejamento (proposal, specs, design e tasks) e aguarda a minha revisão antes de aplicar o código.
+Observação: Mantenha a mesma stack do projeto, caso for necessário adição/remoção, me informe para a aprovação.
+

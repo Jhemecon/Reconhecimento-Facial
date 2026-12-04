@@ -1,0 +1,57 @@
+PROJETO 05 - Reconhecimento Facial para Controle de Acesso de alunos dentro da sala
+• Produto Final: Sistema de reconhecimento facial.
+    O sistema deverá demonstrar:
+        o Cadastro de usuários;
+        o Captura de imagem pela câmera;
+        o Reconhecimento facial em tempo real ou por fotografia;
+        o Identificação do usuário cadastrado;
+        o Autorização ou bloqueio de acesso;
+        o Registro das tentativas de acesso;
+    O sistema deverá possuir telas como:
+        o Login (opcional)
+        o Cadastro
+        o Captura facial
+        o Lista de usuários
+        o Histórico de acessos
+        o Configurações
+        o Painel administrativo
+
+Os assuntos que devem integrar ao desenvolvimento do sistema são:
+Transformações Lineares
+    Conteúdos:
+        • Matrizes e Transformações;
+        • Transformações Lineares;
+        • Núcleo e Imagem;
+        • Mudança de Base.
+    Aplicações no sistema
+        • captura da imagem;
+        • alinhamento da face;
+        • redimensionamento;
+        • normalização;
+        • processamento da imagem.
+
+Autovalores, Autovetores e Diagonalização
+    Conteúdos:
+        • Polinômio Característico;
+        • Autovalores;
+        • Autovetores;
+        • Diagonalização.
+    Aplicações
+        • reconhecimento facial;
+        • extração de características;
+        • redução da dimensionalidade;
+        • algoritmo Eigenfaces;
+        • classificação de rostos.
+
+Espaços com Produto Interno
+    Conteúdos:
+        • Produto Interno;
+        • Ortogonalidade;
+        • Processo de Gram-Schmidt;
+        • Projeção Ortogonal.
+    Aplicações
+        • comparação entre rostos;
+        • cálculo de similaridade;
+        • classificação das imagens;
+        • decisão de reconhecimento;
+        • redução de ruídos.

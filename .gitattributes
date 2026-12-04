@@ -1,0 +1,11 @@
+# Binary model files - use Git LFS
+*.onnx filter=lfs diff=lfs merge=lfs -text
+*.task filter=lfs diff=lfs merge=lfs -text
+
+# Attendance database - not tracked
+attendance.db filter=lfs diff=lfs merge=lfs -text
+
+# Python
+*.pyc
+__pycache__/
+*.pch

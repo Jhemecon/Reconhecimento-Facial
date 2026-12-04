@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+ENV/
+.venv/
+
+# OpenSpec / Change artifacts
+openspec/changes/**/.openspec.yaml
+openspec/changes/**/.git/
+openspec/specs/
+
+# Project-specific
+attendance.db
+models/*.onnx
+models/*.task
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Media
+*.mp4
+*.avi
+*.mov

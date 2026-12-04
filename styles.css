@@ -13,11 +13,15 @@
 }
 
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--canvas); color: var(--ink); font-size: 14px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); font-size: 16px; line-height: 1.6; }
 button, input { font: inherit; }
 a { color: inherit; text-decoration: none; }
 button, a, input { -webkit-tap-highlight-color: transparent; }
 button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid rgba(104, 88, 223, .28); outline-offset: 2px; }
+
+/* Skip link for screen readers */
+.skip-link { position: absolute; left: -999px; width: 1px; height: 1px; overflow: hidden; transition: left 0.2s; }
+.skip-link:focus { position: fixed; left: 20px; top: 20px; width: 300px; padding: 8px; background: var(--violet); color: white; z-index: 100; border-radius: 4px; }
 .app-shell { min-height: 100vh; }
 
 .sidebar { position: fixed; inset: 0 auto 0 0; z-index: 5; display: flex; flex-direction: column; width: 248px; padding: 27px 17px 19px; background: #fff; border-right: 1px solid var(--line); }
@@ -258,3 +262,24 @@ td small { margin-top: 3px; color: #a0a4b2; font-size: 9px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+/* Settings, biometric status and small actions */
+.student-identity { flex: 1; min-width: 0; }
+.student-row .button-small { margin-left: auto; }
+.button-small { min-height: 29px; padding: 0 10px; font-size: 9px; }
+.biometric-registered { background: #eaf8f1; color: #27865f; }
+.biometric-pending { background: #fff7e8; color: #9a6b1f; }
+.biometric-failed { background: #fff1ed; color: #b45c4a; }
+.settings-card { margin-bottom: 15px; }
+.setting-row { display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 13px 0; border-top: 1px solid #f0f1f5; color: #5e6476; font-size: 10px; }
+.setting-row:first-of-type { border-top: 0; }
+.setting-row input[type="range"] { flex: 1; max-width: 260px; accent-color: var(--violet); }
+.setting-row input[type="number"], .setting-row select { min-height: 34px; padding: 0 9px; border: 1px solid #e3e5ee; border-radius: 7px; background: white; color: #51586b; font: inherit; }
+.setting-row input[type="number"] { width: 90px; }
+.checkbox-checkbox { display: inline-flex; align-items: center; gap: 8px; color: #6f7588; font-weight: 400; }
+.checkbox-checkbox input { accent-color: var(--violet); }
+#settingsStatus { margin-top: 10px; min-height: 14px; }
+.result-panel details { margin-top: 8px; }
+.result-panel summary { cursor: pointer; color: #51586b; font-size: 10px; font-weight: 700; }
+.result-panel pre { max-height: 190px; overflow: auto; padding: 9px; border-radius: 6px; background: #f6f7fb; color: #51586b; font-size: 9px; white-space: pre-wrap; }
+.table-footnote code { font-size: 9px; }

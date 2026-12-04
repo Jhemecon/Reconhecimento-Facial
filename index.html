@@ -4,15 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="Protótipo educacional de controle de presença com reconhecimento facial">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap" rel="stylesheet">
   <title>Presença — Protótipo educacional</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 128 128%22><path fill=%22none%22 stroke=%22currentColor%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 stroke-width=%2216%22 d=%22M21.5 13.5L10.5 24.5 5 19l-5 5 5 5 1.5-1.5L8.5 13 3.5 7.5l-5 5 5 5 1.5-1.5L13.5 8z%22%3E"></svg>">
+  <script src="api.js" defer></script>
   <script src="views/dashboard.js" defer></script>
   <script src="views/students.js" defer></script>
   <script src="views/recognition.js" defer></script>
   <script src="views/history.js" defer></script>
+  <script src="views/settings.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
+  <!-- Skip link for screen readers -->
+  <a href="#pageContent" class="skip-link">Pular para o conteúdo principal</a>
   <div class="app-shell">
     <aside class="sidebar" id="sidebar">
       <a class="brand" href="#inicio" aria-label="Presença, ir para o início">
@@ -26,6 +35,7 @@
         <a class="nav-link" href="#cadastro" data-page="cadastro"><span class="nav-icon" aria-hidden="true">＋</span>Alunos</a>
         <a class="nav-link" href="#reconhecimento" data-page="reconhecimento"><span class="nav-icon" aria-hidden="true">◎</span>Reconhecimento</a>
         <a class="nav-link" href="#historico" data-page="historico"><span class="nav-icon" aria-hidden="true">▤</span>Histórico</a>
+        <a class="nav-link" href="#configuracoes" data-page="configuracoes"><span class="nav-icon" aria-hidden="true">⚙</span>Configurações</a>
       </nav>
 
       <div class="sidebar-bottom">
